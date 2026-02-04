@@ -1,0 +1,478 @@
+[
+    {
+        "label": "PyPDFLoader",
+        "importPath": "langchain.document_loaders",
+        "description": "langchain.document_loaders",
+        "isExtraImport": true,
+        "detail": "langchain.document_loaders",
+        "documentation": {}
+    },
+    {
+        "label": "DirectoryLoader",
+        "importPath": "langchain.document_loaders",
+        "description": "langchain.document_loaders",
+        "isExtraImport": true,
+        "detail": "langchain.document_loaders",
+        "documentation": {}
+    },
+    {
+        "label": "RecursiveCharacterTextSplitter",
+        "importPath": "langchain.text_splitter",
+        "description": "langchain.text_splitter",
+        "isExtraImport": true,
+        "detail": "langchain.text_splitter",
+        "documentation": {}
+    },
+    {
+        "label": "HuggingFaceEmbeddings",
+        "importPath": "langchain.embeddings",
+        "description": "langchain.embeddings",
+        "isExtraImport": true,
+        "detail": "langchain.embeddings",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "langchain.schema",
+        "description": "langchain.schema",
+        "isExtraImport": true,
+        "detail": "langchain.schema",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "download_hugging_face_embeddings",
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "isExtraImport": true,
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "load_pdf_file",
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "isExtraImport": true,
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "filter_to_minimal_docs",
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "isExtraImport": true,
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "text_split",
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "isExtraImport": true,
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "download_hugging_face_embeddings",
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "isExtraImport": true,
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "PineconeVectorStore",
+        "importPath": "langchain_pinecone",
+        "description": "langchain_pinecone",
+        "isExtraImport": true,
+        "detail": "langchain_pinecone",
+        "documentation": {}
+    },
+    {
+        "label": "PineconeVectorStore",
+        "importPath": "langchain_pinecone",
+        "description": "langchain_pinecone",
+        "isExtraImport": true,
+        "detail": "langchain_pinecone",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "create_retrieval_chain",
+        "importPath": "langchain.chains",
+        "description": "langchain.chains",
+        "isExtraImport": true,
+        "detail": "langchain.chains",
+        "documentation": {}
+    },
+    {
+        "label": "create_stuff_documents_chain",
+        "importPath": "langchain.chains.combine_documents",
+        "description": "langchain.chains.combine_documents",
+        "isExtraImport": true,
+        "detail": "langchain.chains.combine_documents",
+        "documentation": {}
+    },
+    {
+        "label": "ChatPromptTemplate",
+        "importPath": "langchain_core.prompts",
+        "description": "langchain_core.prompts",
+        "isExtraImport": true,
+        "detail": "langchain_core.prompts",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "src.prompt",
+        "description": "src.prompt",
+        "isExtraImport": true,
+        "detail": "src.prompt",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "find_packages",
+        "importPath": "setuptools",
+        "description": "setuptools",
+        "isExtraImport": true,
+        "detail": "setuptools",
+        "documentation": {}
+    },
+    {
+        "label": "setup",
+        "importPath": "setuptools",
+        "description": "setuptools",
+        "isExtraImport": true,
+        "detail": "setuptools",
+        "documentation": {}
+    },
+    {
+        "label": "Pinecone",
+        "importPath": "pinecone",
+        "description": "pinecone",
+        "isExtraImport": true,
+        "detail": "pinecone",
+        "documentation": {}
+    },
+    {
+        "label": "ServerlessSpec",
+        "importPath": "pinecone",
+        "description": "pinecone",
+        "isExtraImport": true,
+        "detail": "pinecone",
+        "documentation": {}
+    },
+    {
+        "label": "load_pdf_file",
+        "kind": 2,
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "peekOfCode": "def load_pdf_file(data):\n    loader= DirectoryLoader(data,\n                            glob=\"*.pdf\",\n                            loader_cls=PyPDFLoader)\n    documents=loader.load()\n    return documents\ndef filter_to_minimal_docs(docs: List[Document]) -> List[Document]:\n    \"\"\"\n    Given a list of Document objects, return a new list of Document objects\n    containing only 'source' in metadata and the original page_content.",
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "filter_to_minimal_docs",
+        "kind": 2,
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "peekOfCode": "def filter_to_minimal_docs(docs: List[Document]) -> List[Document]:\n    \"\"\"\n    Given a list of Document objects, return a new list of Document objects\n    containing only 'source' in metadata and the original page_content.\n    \"\"\"\n    minimal_docs: List[Document] = []\n    for doc in docs:\n        src = doc.metadata.get(\"source\")\n        minimal_docs.append(\n            Document(",
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "text_split",
+        "kind": 2,
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "peekOfCode": "def text_split(extracted_data):\n    text_splitter=RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=20)\n    text_chunks=text_splitter.split_documents(extracted_data)\n    return text_chunks\n#Download the Embeddings from HuggingFace \ndef download_hugging_face_embeddings():\n    embeddings=HuggingFaceEmbeddings(model_name='sentence-transformers/all-MiniLM-L6-v2')  #this model return 384 dimensions\n    return embeddings",
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "download_hugging_face_embeddings",
+        "kind": 2,
+        "importPath": "src.helper",
+        "description": "src.helper",
+        "peekOfCode": "def download_hugging_face_embeddings():\n    embeddings=HuggingFaceEmbeddings(model_name='sentence-transformers/all-MiniLM-L6-v2')  #this model return 384 dimensions\n    return embeddings",
+        "detail": "src.helper",
+        "documentation": {}
+    },
+    {
+        "label": "system_prompt",
+        "kind": 5,
+        "importPath": "src.prompt",
+        "description": "src.prompt",
+        "peekOfCode": "system_prompt = (\n    \"You are an Medical assistant for question-answering tasks. \"\n    \"Use the following pieces of retrieved context to answer \"\n    \"the question. If you don't know the answer, say that you \"\n    \"don't know. Use three sentences maximum and keep the \"\n    \"answer concise.\"\n    \"\\n\\n\"\n    \"{context}\"\n)",
+        "detail": "src.prompt",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def index():\n    return render_template('chat.html')\n@app.route(\"/get\", methods=[\"GET\", \"POST\"])\ndef chat():\n    msg = request.form[\"msg\"]\n    input = msg\n    print(input)\n    response = rag_chain.invoke({\"input\": msg})\n    print(\"Response : \", response[\"answer\"])\n    return str(response[\"answer\"])",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "chat",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def chat():\n    msg = request.form[\"msg\"]\n    input = msg\n    print(input)\n    response = rag_chain.invoke({\"input\": msg})\n    print(\"Response : \", response[\"answer\"])\n    return str(response[\"answer\"])\nif __name__ == '__main__':\n    app.run(host=\"0.0.0.0\", port= 8080, debug= True)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "app = Flask(__name__)\nload_dotenv()\nPINECONE_API_KEY=os.environ.get('PINECONE_API_KEY')\nOPENAI_API_KEY=os.environ.get('OPENAI_API_KEY')\nos.environ[\"PINECONE_API_KEY\"] = PINECONE_API_KEY\nos.environ[\"OPENAI_API_KEY\"] = OPENAI_API_KEY\nembeddings = download_hugging_face_embeddings()\nindex_name = \"medical-chatbot\" \n# Embed each chunk and upsert the embeddings into your Pinecone index.\ndocsearch = PineconeVectorStore.from_existing_index(",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PINECONE_API_KEY\"]",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "os.environ[\"PINECONE_API_KEY\"] = PINECONE_API_KEY\nos.environ[\"OPENAI_API_KEY\"] = OPENAI_API_KEY\nembeddings = download_hugging_face_embeddings()\nindex_name = \"medical-chatbot\" \n# Embed each chunk and upsert the embeddings into your Pinecone index.\ndocsearch = PineconeVectorStore.from_existing_index(\n    index_name=index_name,\n    embedding=embeddings\n)\nretriever = docsearch.as_retriever(search_type=\"similarity\", search_kwargs={\"k\":3})",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"OPENAI_API_KEY\"]",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "os.environ[\"OPENAI_API_KEY\"] = OPENAI_API_KEY\nembeddings = download_hugging_face_embeddings()\nindex_name = \"medical-chatbot\" \n# Embed each chunk and upsert the embeddings into your Pinecone index.\ndocsearch = PineconeVectorStore.from_existing_index(\n    index_name=index_name,\n    embedding=embeddings\n)\nretriever = docsearch.as_retriever(search_type=\"similarity\", search_kwargs={\"k\":3})\nchatModel = ChatOpenAI(model=\"gpt-4o\")",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "embeddings",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "embeddings = download_hugging_face_embeddings()\nindex_name = \"medical-chatbot\" \n# Embed each chunk and upsert the embeddings into your Pinecone index.\ndocsearch = PineconeVectorStore.from_existing_index(\n    index_name=index_name,\n    embedding=embeddings\n)\nretriever = docsearch.as_retriever(search_type=\"similarity\", search_kwargs={\"k\":3})\nchatModel = ChatOpenAI(model=\"gpt-4o\")\nprompt = ChatPromptTemplate.from_messages(",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "index_name",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "index_name = \"medical-chatbot\" \n# Embed each chunk and upsert the embeddings into your Pinecone index.\ndocsearch = PineconeVectorStore.from_existing_index(\n    index_name=index_name,\n    embedding=embeddings\n)\nretriever = docsearch.as_retriever(search_type=\"similarity\", search_kwargs={\"k\":3})\nchatModel = ChatOpenAI(model=\"gpt-4o\")\nprompt = ChatPromptTemplate.from_messages(\n    [",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "docsearch",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "docsearch = PineconeVectorStore.from_existing_index(\n    index_name=index_name,\n    embedding=embeddings\n)\nretriever = docsearch.as_retriever(search_type=\"similarity\", search_kwargs={\"k\":3})\nchatModel = ChatOpenAI(model=\"gpt-4o\")\nprompt = ChatPromptTemplate.from_messages(\n    [\n        (\"system\", system_prompt),\n        (\"human\", \"{input}\"),",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "retriever",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "retriever = docsearch.as_retriever(search_type=\"similarity\", search_kwargs={\"k\":3})\nchatModel = ChatOpenAI(model=\"gpt-4o\")\nprompt = ChatPromptTemplate.from_messages(\n    [\n        (\"system\", system_prompt),\n        (\"human\", \"{input}\"),\n    ]\n)\nquestion_answer_chain = create_stuff_documents_chain(chatModel, prompt)\nrag_chain = create_retrieval_chain(retriever, question_answer_chain)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "chatModel",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "chatModel = ChatOpenAI(model=\"gpt-4o\")\nprompt = ChatPromptTemplate.from_messages(\n    [\n        (\"system\", system_prompt),\n        (\"human\", \"{input}\"),\n    ]\n)\nquestion_answer_chain = create_stuff_documents_chain(chatModel, prompt)\nrag_chain = create_retrieval_chain(retriever, question_answer_chain)\n@app.route(\"/\")",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "prompt",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "prompt = ChatPromptTemplate.from_messages(\n    [\n        (\"system\", system_prompt),\n        (\"human\", \"{input}\"),\n    ]\n)\nquestion_answer_chain = create_stuff_documents_chain(chatModel, prompt)\nrag_chain = create_retrieval_chain(retriever, question_answer_chain)\n@app.route(\"/\")\ndef index():",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "question_answer_chain",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "question_answer_chain = create_stuff_documents_chain(chatModel, prompt)\nrag_chain = create_retrieval_chain(retriever, question_answer_chain)\n@app.route(\"/\")\ndef index():\n    return render_template('chat.html')\n@app.route(\"/get\", methods=[\"GET\", \"POST\"])\ndef chat():\n    msg = request.form[\"msg\"]\n    input = msg\n    print(input)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "rag_chain",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "rag_chain = create_retrieval_chain(retriever, question_answer_chain)\n@app.route(\"/\")\ndef index():\n    return render_template('chat.html')\n@app.route(\"/get\", methods=[\"GET\", \"POST\"])\ndef chat():\n    msg = request.form[\"msg\"]\n    input = msg\n    print(input)\n    response = rag_chain.invoke({\"input\": msg})",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PINECONE_API_KEY\"]",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "os.environ[\"PINECONE_API_KEY\"] = PINECONE_API_KEY\nos.environ[\"OPENAI_API_KEY\"] = OPENAI_API_KEY\nextracted_data=load_pdf_file(data='data/')\nfilter_data = filter_to_minimal_docs(extracted_data)\ntext_chunks=text_split(filter_data)\nembeddings = download_hugging_face_embeddings()\npinecone_api_key = PINECONE_API_KEY\npc = Pinecone(api_key=pinecone_api_key)\nindex_name = \"medical-chatbot\"  # change if desired\nif not pc.has_index(index_name):",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"OPENAI_API_KEY\"]",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "os.environ[\"OPENAI_API_KEY\"] = OPENAI_API_KEY\nextracted_data=load_pdf_file(data='data/')\nfilter_data = filter_to_minimal_docs(extracted_data)\ntext_chunks=text_split(filter_data)\nembeddings = download_hugging_face_embeddings()\npinecone_api_key = PINECONE_API_KEY\npc = Pinecone(api_key=pinecone_api_key)\nindex_name = \"medical-chatbot\"  # change if desired\nif not pc.has_index(index_name):\n    pc.create_index(",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "filter_data",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "filter_data = filter_to_minimal_docs(extracted_data)\ntext_chunks=text_split(filter_data)\nembeddings = download_hugging_face_embeddings()\npinecone_api_key = PINECONE_API_KEY\npc = Pinecone(api_key=pinecone_api_key)\nindex_name = \"medical-chatbot\"  # change if desired\nif not pc.has_index(index_name):\n    pc.create_index(\n        name=index_name,\n        dimension=384,",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "embeddings",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "embeddings = download_hugging_face_embeddings()\npinecone_api_key = PINECONE_API_KEY\npc = Pinecone(api_key=pinecone_api_key)\nindex_name = \"medical-chatbot\"  # change if desired\nif not pc.has_index(index_name):\n    pc.create_index(\n        name=index_name,\n        dimension=384,\n        metric=\"cosine\",\n        spec=ServerlessSpec(cloud=\"aws\", region=\"us-east-1\"),",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "pinecone_api_key",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "pinecone_api_key = PINECONE_API_KEY\npc = Pinecone(api_key=pinecone_api_key)\nindex_name = \"medical-chatbot\"  # change if desired\nif not pc.has_index(index_name):\n    pc.create_index(\n        name=index_name,\n        dimension=384,\n        metric=\"cosine\",\n        spec=ServerlessSpec(cloud=\"aws\", region=\"us-east-1\"),\n    )",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "pc",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "pc = Pinecone(api_key=pinecone_api_key)\nindex_name = \"medical-chatbot\"  # change if desired\nif not pc.has_index(index_name):\n    pc.create_index(\n        name=index_name,\n        dimension=384,\n        metric=\"cosine\",\n        spec=ServerlessSpec(cloud=\"aws\", region=\"us-east-1\"),\n    )\nindex = pc.Index(index_name)",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "index_name",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "index_name = \"medical-chatbot\"  # change if desired\nif not pc.has_index(index_name):\n    pc.create_index(\n        name=index_name,\n        dimension=384,\n        metric=\"cosine\",\n        spec=ServerlessSpec(cloud=\"aws\", region=\"us-east-1\"),\n    )\nindex = pc.Index(index_name)\ndocsearch = PineconeVectorStore.from_documents(",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "index = pc.Index(index_name)\ndocsearch = PineconeVectorStore.from_documents(\n    documents=text_chunks,\n    index_name=index_name,\n    embedding=embeddings, \n)",
+        "detail": "store_index",
+        "documentation": {}
+    },
+    {
+        "label": "docsearch",
+        "kind": 5,
+        "importPath": "store_index",
+        "description": "store_index",
+        "peekOfCode": "docsearch = PineconeVectorStore.from_documents(\n    documents=text_chunks,\n    index_name=index_name,\n    embedding=embeddings, \n)",
+        "detail": "store_index",
+        "documentation": {}
+    }
+]
